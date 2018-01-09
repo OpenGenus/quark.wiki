@@ -12,9 +12,10 @@ The best part is that the massive effort put to build this awesome search engine
 
 We love new family members. We encourage you to discuss with us on how can you help us, take up and solve an issue and revolutionize the World irrespective of your experience or knowledge. We keep things simple, so, that everyone on our planet can contribute to this Offline Mission and we are, always, ready to help you out. 
 
-Over 700 people left a mark in history by becoming an OpenGenus family member. You are next.  
+>  Over 700 people left a mark in history by becoming an OpenGenus family member. You are next.  
 
 Web: [opengenus.org](http://opengenus.org)
+
 GitHub: [github.com/OpenGenus](https://github.com/OpenGenus)
 
 # License
