@@ -16,7 +16,7 @@ The best part is that the massive effort put to build this awesome search engine
 
 Enjoy this tweet by David Heinemeier Hansson:
 <p align="center">
-<img src="https://github.com/AdiChat/quark/blob/master/preview/ddh.png" />
+<img src="https://github.com/AdiChat/quark/blob/master/preview/ddh.png" alt="David Heinemeier Hansson's tweet" />
 </p>
 
 > How can one search bubble sort if there is no internet? The solution is **OpenGenus Quark**.
